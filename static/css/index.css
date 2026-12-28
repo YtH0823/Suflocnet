@@ -113,11 +113,6 @@ figcaption {
   overflow-wrap: anywhere;
 }
 
-#abstract a {
-  color: #0964a4;
-  text-decoration: underline;
-}
-
 .footer {
   background: #fff;
   color: #606873;
